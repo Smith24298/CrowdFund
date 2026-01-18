@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+/* Toaster styles for light/dark mode */
+[data-sonner-toast] {
+  background: white !important;
+}
+
+.dark [data-sonner-toast] {
+  background: #1a1a1a !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.dark [data-sonner-toast] [data-title] {
+  color: white !important;
+}
+
+.dark [data-sonner-toast] [data-description] {
+  color: rgba(255, 255, 255, 0.7) !important;
+}
